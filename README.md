@@ -18,7 +18,7 @@
 
 ## 🚀 Sobre mim
 
-Sou estudante de Ciência da Computação e estou no 2º semestre. Previsão de conclusão em **DEZ/2029**
+Sou estudante de Ciência da Computação e estou no 3º semestre. Previsão de conclusão em **DEZ/2029**
 
 Atualmente, venho desenvolvendo projetos acadêmicos e pessoais envolvendo **Python, Inteligência Artificial, Desenvolvimento Web, Dados, IoT e Cloud Computing**, buscando transformar conhecimentos teóricos em aplicações práticas.
 
